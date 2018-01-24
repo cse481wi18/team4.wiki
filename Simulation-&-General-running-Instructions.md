@@ -11,5 +11,5 @@ For specific services:
 * Rviz (Visualization): In a new terminal, run `cd /home/team4/catkin_ws/ && rosrun rviz rviz`
 
 
-OR run:
+OR for navigation stuff run:
 `roslaunch applications build_map.launch`
