@@ -10,3 +10,6 @@ For specific services:
 * Karto SLAM node (Navigation): In a new terminal, run `cd /home/team4/catkin_ws/ && roslaunch fetch_navigation build_map.launch`
 * Rviz (Visualization): In a new terminal, run `cd /home/team4/catkin_ws/ && rosrun rviz rviz`
 
+
+OR run:
+`roslaunch applications build_map.launch`
