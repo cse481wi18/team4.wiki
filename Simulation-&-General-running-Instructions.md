@@ -13,3 +13,9 @@ For specific services:
 
 OR for navigation stuff run:
 `roslaunch applications build_map.launch`
+
+-------------------
+For running demo:
+
+* `roslaunch fetch_moveit_config move_group.launch` (specific for arm_obstacle_demo.py)
+* In a new terminal: run `rosrun applications arm_obstacle_demo.py`
