@@ -19,3 +19,5 @@ For running demos:
 * First run roscore & rviz (see above for commands)
 * In a new terminal: `roslaunch fetch_moveit_config move_group.launch` (specific for arm_obstacle_demo.py)
 * In a new terminal: run `rosrun applications arm_obstacle_demo.py`
+
+If it looks like running the application isn't getting a result (e.g. it's hanging), stop & rerun `roslaunch fetch_moveit_config move_group.launch`
