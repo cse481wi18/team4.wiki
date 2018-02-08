@@ -1,0 +1,1 @@
+From Lab 28: arm.move_to_pose commands a position for the wrist_roll_link, not the gripper_link. Therefore, the wrist should move over one of the markers. It's okay for your gripper to collide with the scene in this lab because we are just demonstrating the functionality of the system. It will be up to you to put together a working system for your projects :).
