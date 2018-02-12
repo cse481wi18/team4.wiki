@@ -21,3 +21,9 @@ For running demos:
 * In a new terminal: run `rosrun applications arm_obstacle_demo.py`
 
 If it looks like running the application isn't getting a result (e.g. it's hanging), stop & rerun `roslaunch fetch_moveit_config move_group.launch`
+
+-------------------
+For running perception (Using week 6's lab as example):
+* First run roscore & rviz (see above for commands), gazebo not needed (verify plz)
+* In a new terminal: `rosrun applications repub_pointcloud_demo.py /home/team4/data/tags.bag`
+* In a new terminal: `rosrun perception point_cloud_demo cloud_in:=mock_point_cloud` (make sure everything is compiled via `catkin build`
