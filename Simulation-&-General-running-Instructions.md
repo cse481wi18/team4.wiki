@@ -27,3 +27,4 @@ For running perception (Using week 6's lab as example):
 * First run roscore & rviz (see above for commands), gazebo not needed (verify plz)
 * In a new terminal: `rosrun applications repub_pointcloud_demo.py /home/team4/data/tags.bag`
 * In a new terminal: `rosrun perception point_cloud_demo cloud_in:=mock_point_cloud` (make sure everything is compiled via `catkin build`
+* In rviz, need a PointCloud2 display in RViz with the table_cloud topic to see the segmented point cloud.
