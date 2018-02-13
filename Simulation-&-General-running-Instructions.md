@@ -22,6 +22,12 @@ For running demos:
 
 If it looks like running the application isn't getting a result (e.g. it's hanging), stop & rerun `roslaunch fetch_moveit_config move_group.launch`
 
+
+
+---------------
+build with debugger:
+catkin build --cmake-args -DCMAKE_BUILD_TYPE=RelWithDebInfo
+
 -------------------
 For running perception (Using week 6's lab as example):
 * First run roscore & rviz (see above for commands), gazebo not needed (verify plz)
