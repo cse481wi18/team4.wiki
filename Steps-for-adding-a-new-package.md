@@ -1,5 +1,7 @@
+Run: 
 `cd cse481c
 catkin create pkg perception_msgs --catkin-deps message_generation message_runtime`
+Then: 
 
 1. Add perception_msgs in find_packages in CmakeList.txt
 2. <build_depend>perception_msgs</..>
