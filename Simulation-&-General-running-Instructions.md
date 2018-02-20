@@ -41,4 +41,4 @@ For making labels (Lab 34):
 * In a new terminal run: `roslaunch applications assignment6_2.launch`
 * In a new terminal run: `cd ~/data/objects && rosrun perception extract_features <NAME_OF_LABEL>.bag <NAME_OF_LABEL>`
 * In a new terminal run: `rostopic echo object_features`
-* In a new terminal run: `rosbag play N<AME_OF_LABEL>.bag`
+* In a new terminal run: `rosbag play <NAME_OF_LABEL>.bag`
