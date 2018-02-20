@@ -31,6 +31,14 @@ build with debugger: (aliased as `cb` for just building or `ccb` to clean and bu
 -------------------
 For running perception (Using week 6's lab as example):
 * First run roscore & rviz (see above for commands), gazebo not needed (verify plz)
-* In a new terminal: `rosrun applications repub_pointcloud_demo.py /home/team4/data/tags.bag`
-* In a new terminal: `rosrun perception point_cloud_demo cloud_in:=mock_point_cloud` (make sure everything is compiled via `catkin build`
+* In a new terminal run: `rosrun applications repub_pointcloud_demo.py /home/team4/data/tags.bag`
+* In a new terminal run: `rosrun perception point_cloud_demo cloud_in:=mock_point_cloud` (make sure everything is compiled via `catkin build`
 * In rviz, need a PointCloud2 display in RViz with the table_cloud topic to see the segmented point cloud.
+
+-------------------
+For making labels (Lab 34):
+* Build and run command: `rosrun applications repub_pointcloud_demo.py /home/team4/data/<NAME_OF_LABEL>.bag`
+* In a new terminal run: `roslaunch applications assignment6_2.launch`
+* In a new terminal run: `cd ~/data/objects && rosrun perception extract_features <NAME_OF_LABEL>.bag <NAME_OF_LABEL>`
+* In a new terminal run: `rostopic echo object_features`
+* In a new terminal run: `rosbag play N<AME_OF_LABEL>.bag`
