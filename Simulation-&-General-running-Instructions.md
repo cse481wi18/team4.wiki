@@ -26,7 +26,7 @@ If it looks like running the application isn't getting a result (e.g. it's hangi
 
 ---------------
 build with debugger: (aliased as `cb` for just building or `ccb` to clean and build):
-catkin build --cmake-args -DCMAKE_BUILD_TYPE=RelWithDebInfo
+`catkin build --cmake-args -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
 -------------------
 For running perception (Using week 6's lab as example):
