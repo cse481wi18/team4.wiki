@@ -42,4 +42,4 @@ For making labels and recognizing labels(Lab 34):
 * In a new terminal run: `cd ~/data/objects && rosrun perception extract_features <NAME_OF_LABEL>.bag <NAME_OF_LABEL>`
 * In a new terminal run: `rostopic echo object_features`
 * In a new terminal run: `rosbag play <NAME_OF_LABEL>.bag`
-* **Finally**, to run the demo for labels: `rosparam set <some number greater than 0>` then run `./extract_features.sh`
+* **Finally**, to run the demo for labels: `rosparam set size_weight <some number greater than 0>` then run `./extract_features.sh`
