@@ -36,10 +36,10 @@ For running perception (Using week 6's lab as example):
 * In rviz, need a PointCloud2 display in RViz with the table_cloud topic to see the segmented point cloud.
 
 -------------------
-For making labels (Lab 34):
-* Build and run command: `rosrun applications repub_pointcloud_demo.py /home/team4/data/<NAME_OF_LABEL>.bag`
+For making labels and recognizing labels(Lab 34):
+* Build and run command: `rosrun applications repub_pointcloud_demo.py /home/team4/data/<NAME_OF_LABEL>.bag` *NO NEED TO RUN THIS WHEN MAKING LABELS*.
 * In a new terminal run: `roslaunch applications assignment6_2.launch`
 * In a new terminal run: `cd ~/data/objects && rosrun perception extract_features <NAME_OF_LABEL>.bag <NAME_OF_LABEL>`
 * In a new terminal run: `rostopic echo object_features`
 * In a new terminal run: `rosbag play <NAME_OF_LABEL>.bag`
-* **Finally**, to run the demo for labels: `roslaunch applications lab34.launch data_dir:=/home/team4/data/objects/labels/` after running repub on `objects.bag`
+* **Finally**, to run the demo for labels: `roslaunch applications lab34.launch data_dir:=/home/team4/data/objects/labels/` 
