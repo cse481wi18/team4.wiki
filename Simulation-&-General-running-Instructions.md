@@ -42,3 +42,4 @@ For making labels (Lab 34):
 * In a new terminal run: `cd ~/data/objects && rosrun perception extract_features <NAME_OF_LABEL>.bag <NAME_OF_LABEL>`
 * In a new terminal run: `rostopic echo object_features`
 * In a new terminal run: `rosbag play <NAME_OF_LABEL>.bag`
+* **Finally**, to run the demo for labels: `roslaunch applications lab34.launch data_dir:=/home/team4/data/objects/labels/` after running repub on `objects.bag`
