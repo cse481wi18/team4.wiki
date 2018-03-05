@@ -8,3 +8,9 @@ TO test perception:
 
 `roslaunch fetch_gazebo playground.launch`
 ` rosrun pathfinding brain.py`
+---
+
+astro
+
+`roslaunch applications tennis_ball_map.launch`
+`roslaunch applications see_tennis_balls.launch`
