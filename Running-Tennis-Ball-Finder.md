@@ -7,10 +7,12 @@ TO test perception:
 ` roslaunch applications hallucinate_tennis_balls.launch data_dir:=/home/team4/catkin_ws/src/cse481wi18/tennis_ball_perception_data/`
 
 `roslaunch fetch_gazebo playground.launch`
+
 ` rosrun pathfinding brain.py`
+
 ---
 
-astro
+## astro ##
 
 `roslaunch applications tennis_ball_map.launch`
 `roslaunch applications see_tennis_balls.launch`
