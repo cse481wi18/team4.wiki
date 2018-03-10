@@ -1,4 +1,4 @@
-TO test perception:
+## To test perception: ##
 
 `rosrun applications repub_pointcloud_demo.py /home/team4/catkin_ws/src/cse481wi18/tennis_ball_perception_data/reachable.bag`
 
@@ -6,17 +6,23 @@ TO test perception:
 
 ` roslaunch applications hallucinate_tennis_balls.launch data_dir:=/home/team4/catkin_ws/src/cse481wi18/tennis_ball_perception_data/`
 
-`roslaunch fetch_gazebo playground.launch`
-
-` rosrun pathfinding brain.py`
 
 ---
 
 ## astro ##
 
-`roslaunch applications tennis_ball_map.launch`
 
 
 `roslaunch applications see_tennis_balls.launch`
 
+---
+## Both ## 
+
+`roslaunch applications tennis_ball_map.launch`
+
 `roslaunch fetch_api move_group.launch`
+
+
+`roslaunch fetch_gazebo playground.launch`
+
+` rosrun pathfinding brain.py`
