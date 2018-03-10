@@ -18,3 +18,5 @@ TO test perception:
 
 
 `roslaunch applications see_tennis_balls.launch`
+
+`roslaunch fetch_api move_group.launch`
