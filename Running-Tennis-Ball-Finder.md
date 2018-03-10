@@ -29,4 +29,4 @@
 
 `roslaunch fetch_gazebo playground.launch`
 
-` rosrun pathfinding brain.py`
+`cd ~/catkin_ws/cse481c/.../pathfinding/src && rosrun pathfinding brain.py`
