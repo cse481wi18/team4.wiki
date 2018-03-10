@@ -17,7 +17,7 @@
 
 
 
-`roslaunch applications see_tennis_balls.launch`
+`roslaunch applications see_tennis_balls.launch` (launches rviz - pick a ?
 
 ---
 ## Both ## 
