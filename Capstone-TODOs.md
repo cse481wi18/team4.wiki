@@ -16,3 +16,9 @@
 
 
 ----------
+TODO TONIGHT (LAST TIME WITH ASTRO) 
+- tuck arm in PBD, reprogram arm pickup path
+- test fgrontend
+
+AND NOTHING ELSE
+
