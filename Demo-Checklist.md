@@ -1,4 +1,8 @@
+FIRST, move obstacles - table thats sitting across from box, to WAYYYY down hall
+orange tape = good places for balls (small) but near red circles. 
+(red tape circle nearest to control computer NOT our team)
 
+Put on grippers - chopsticks facign in.
 
 * git fetch,checkout tag pull down files
 * `setrobot astro && rosrun rviz rviz -d ~/Desktop/team4navif.rviz` ON LAPTOP
