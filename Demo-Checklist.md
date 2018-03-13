@@ -1,4 +1,4 @@
-FIRST, move obstacles - table thats sitting across from box, to WAYYYY down hall
+FIRST, move obstacles - table thats sitting across from box (if it's there), to WAYYYY down hall
 orange tape = good places for balls (small) but near red circles. 
 (red tape circle nearest to control computer NOT our team)
 
